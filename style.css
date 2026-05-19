@@ -1,0 +1,31 @@
+body{
+    background-color: #2A5D5A;
+}
+.laqab{
+    background-color: #311313;
+    text-align: center;
+    width: 636px; ;
+    border-radius:20px ;
+    color: white;
+    margin: 22px auto;
+    font-size:64px ;
+    padding: 10px; 
+    margin-top: 22px;
+}
+.korobka{
+    background-color: black;
+    width: 1000px;
+    margin: auto;
+border: 10px solid red;
+padding: 21px 52px 21px 52px ;
+}
+.desc{
+    background-color: #1FE8B7;
+font-size: 24px;
+font-weight: 700;
+width: 896px;
+margin: auto;
+text-align: center;
+margin-bottom: 30px;
+padding: 54px 40px;
+}
